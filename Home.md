@@ -1,4 +1,4 @@
-# FINANTIAL MESSAGE TRANSFER 2.0.7
+# FINANCIAL MESSAGE TRANSFER 2.0.7
 
 ![fimet_logo](https://user-images.githubusercontent.com/6531429/70768753-2b461080-1d2c-11ea-930d-166f830c3516.png)
 
