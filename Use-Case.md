@@ -1,0 +1,20 @@
+An Use Case is a file with extension **uc** and with information of acquirer, issuer, message and validations.
+
+## Editor
+
+![UseCaseEditor](https://user-images.githubusercontent.com/6531429/70767851-66464500-1d28-11ea-96d4-2a176a4da85b.PNG)
+
+## Validations
+
+![UseCaseValidations](https://user-images.githubusercontent.com/6531429/70767909-9d1c5b00-1d28-11ea-828d-32307848968d.PNG)
+
+## Execution
+
+![UseCaseExecution](https://user-images.githubusercontent.com/6531429/70767969-d654cb00-1d28-11ea-8635-c98558f282a1.PNG)
+
+## Report
+Right click on the Fimet project > Fimet Options > Create FIMET Report
+
+All the use cases executed will apper in the report
+
+![ReportDataFimet](https://user-images.githubusercontent.com/6531429/70764785-401ba780-1d1e-11ea-91a1-e9afc53239ad.PNG)
