@@ -2,7 +2,7 @@ An Use Case is a file with extension **uc** and with information of acquirer, is
 
 ## Editor
 
-![UseCaseEditor](https://user-images.githubusercontent.com/6531429/70767851-66464500-1d28-11ea-96d4-2a176a4da85b.PNG)
+![UseCaseEditor](https://user-images.githubusercontent.com/6531429/70768444-c807ae80-1d2a-11ea-8988-f4e321a6e957.PNG)
 
 ## Validations
 
