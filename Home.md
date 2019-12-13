@@ -7,7 +7,8 @@ FIMET is implemented on eclipse 2018-12
 * Parsers
 * Formatter
 * Sockets
-* Use Cases
+* Use Case Editor
+* Converters
 * Reports
 
 ## Libraries used
