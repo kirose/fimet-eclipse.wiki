@@ -1,7 +1,13 @@
 ## Sockets
 You can create sockets and connect it!
 
-![SocketConnection](https://user-images.githubusercontent.com/6531429/70766873-d18e1800-1d24-11ea-8b9e-4872f9d4be23.PNG)
+## Socket Connection
+
+For connect the sockets use Sockets View
+
+![SocketConnection](https://user-images.githubusercontent.com/6531429/70768618-9e9b5280-1d2b-11ea-941e-085a2d16f479.PNG)
+
+## Socket Creation
 
 For create new sockets Window > Preferences > FIMET > Sockets
 
