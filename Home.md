@@ -16,4 +16,4 @@ FIMET is implemented on eclipse 2018-12
 * **ORMLITE** for persist field formats
 * **POI** for excel reports
 * **JCRAFT** for ftp connections (used for download remote files over a FTP server)
-* [**Json-Eclipse-Plugin**](https://github.com/boothen/Json-Eclipse-Plugin/pulse) used for extend with Use Case Editor 
+* [**Json-Eclipse-Plugin**](https://github.com/boothen/Json-Eclipse-Plugin/pulse) used with Use Case Editor 
