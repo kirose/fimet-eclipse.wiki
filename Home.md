@@ -9,6 +9,7 @@ FIMET is implemented on eclipse 2018-12
 ## FIMET features
 * **Parsers:** creation of ISO8583 parsers
 * **Sockets:** creation of sockets and possible connection
+* **Simulators:** for acquirers and issuers
 * **Use Cases:** abstraction of an ISO8583 message
 * **Converters:** convertion between ASCII, EBCDIC, HEX, Binary
 * **Report:** for display the results of use cases execution
