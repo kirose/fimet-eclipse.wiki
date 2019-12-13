@@ -1,5 +1,5 @@
 # FINANTIAL MESSAGE TRANSFER 2.0.7
-FIMET is an open project developed in eclipse the project is aimed at those who work with the ISO8583.
+FIMET is an project developed in eclipse, the project is aimed at those who work with the ISO8583.
 
 FIMET is implemented on eclipse 2018-12
 
