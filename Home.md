@@ -6,8 +6,8 @@ FIMET is an eclipse-plugin project inspired by ISO8583 test automation
 
 FIMET is implemented on eclipse 2018-12
 
-## FIMET features
-* **Parsers:** parsers for of ISO8583, easy configruation
+## Features
+* **Parsers:** for ISO8583 (easy configruation)
 * **Sockets:** for ISO8583 communication
 * **Simulators:** for simulate issuers responses and acquirers request
 * **Use Cases:** is and abstraction of an ISO8583 message for atumated tests
