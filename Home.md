@@ -2,7 +2,19 @@
 
 ![fimet_logo](https://user-images.githubusercontent.com/6531429/70768753-2b461080-1d2c-11ea-930d-166f830c3516.png)
 
-FIMET is an eclipse-plugin project inspired by ISO8583 test automation
+FIMET is an eclipse-plugin project inspired for ISO8583 test automation
+
+
+FIMET is designed to:
+
+ISO8583 mamipulation
+
+ISO8583 tests creation
+
+ISO8583 tests validations
+
+ISO8583 tests automated
+
 
 FIMET is implemented on eclipse 2018-12
 
