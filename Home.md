@@ -7,13 +7,13 @@ FIMET is an eclipse-plugin project inspired for ISO8583 test automation
 
 FIMET is designed to:
 
-ISO8583 mamipulation
+* **ISO8583 mamipulation**
 
-ISO8583 tests creation
+* **ISO8583 tests creation**
 
-ISO8583 tests validations
+* **ISO8583 tests validations**
 
-ISO8583 tests automated
+* **ISO8583 tests automated**
 
 
 FIMET is implemented on eclipse 2018-12
@@ -26,7 +26,7 @@ FIMET is implemented on eclipse 2018-12
 * **Converters:** for easy editor-conversion between ASCII, EBCDIC, HEX, Binary
 * **Report:** for display the results of use cases execution
 
-## Libraries used
+## Third-party librares
 
 * **GSON** used for JSON manipulation
 * **ORMLITE** used for persist field formats, sockets and other information
