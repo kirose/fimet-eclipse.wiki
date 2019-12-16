@@ -28,8 +28,8 @@ FIMET is implemented on eclipse 2018-12
 
 ## Libraries used
 
-* **GSON** for convert ISO8583 to JSON
-* **ORMLITE** for persist field formats
-* **POI** for excel reports
-* **JCRAFT** for ftp connections (used for download remote files over a FTP server)
+* **GSON** used for JSON manipulation
+* **ORMLITE** used for persist field formats, sockets and other information
+* **POI** used for create excel reports
+* **JCRAFT** used for ftp connections (download remote files over a FTP server)
 * [**Json-Eclipse-Plugin**](https://github.com/boothen/Json-Eclipse-Plugin) is extended by Use Case Editor 
