@@ -11,3 +11,5 @@ For connect the sockets use Sockets View
 For create new sockets Window > Preferences > FIMET > Sockets
 
 ![SocketCreate](https://user-images.githubusercontent.com/6531429/70766870-cf2bbe00-1d24-11ea-9f80-af9b81007475.PNG)
+
+If you create a new socket you must reopen your use case for reload the acquirer and issuer combo
