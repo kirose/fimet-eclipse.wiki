@@ -1,5 +1,9 @@
 An Use Case is a file with extension **uc** and with information of acquirer, issuer, message and validations.
 
+## FIMET Project
+A FIMET Project is an extension of Java Project, each FIMET Project store the execution results of use cases for report
+![OpenFimetPerspective](https://user-images.githubusercontent.com/6531429/79032367-70a80c80-7b6b-11ea-93e4-94c99a060f51.png)
+
 ## Editor
 
 ![UseCaseEditor](https://user-images.githubusercontent.com/6531429/70768444-c807ae80-1d2a-11ea-8988-f4e321a6e957.PNG)
