@@ -1,5 +1,5 @@
-# Configure Eclipse for FIMET
-Download **Eclipse 2018-12** [**here**](https://www.eclipse.org/downloads/packages/release/2018-12/r)
+# Configure Eclipse with FIMET
+Download **Eclipse 2018-12** [**here**](https://www.eclipse.org/downloads/packages/release/2018-12/r) for Windows 64 bit
 
 Download **FIMET-eclipse-plugins-2018-12.rar**
 
